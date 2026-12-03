@@ -1,4 +1,4 @@
-<h1 align = "center"><b>Ordus</b></h1>
+<h1 align = "center"><b>Ordusus</b></h1>
 <h2 align = "left"> Feel free to look around: </h2>
 <br>
 <p align="left">
